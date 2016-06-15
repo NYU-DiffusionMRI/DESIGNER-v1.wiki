@@ -47,9 +47,23 @@ diffusion tensor D should be positive definite.
 The theoretical minimal kurtosis value equals -2 [Evans et al., 2000]. However, in the context
 of dMRI, -3/7 might be a more appropriate lower bound on Kapp as stated by Jensen et al. [2005]. Indeed, Jensen et al. [2005] showed that given water molecules confined to spherical pores, the kurtosis converges to -3/7 with the diffusion time going to infinity. In that asymptotic case, diffusion would be fully restricted. However, fully restricted diffusion is not expected in biological tissue. Therefore, it is generally assumed that the apparent kurtosis coefficient should be positive.
 
-** 3. Upper bound on apparent kurtosis coefficient**
+**3. Upper bound on apparent kurtosis coefficient**
 Assuming that the log-transformed diffusion-weighted signal along a fixed gradient
 direction is a monotonically decreasing function of the b-value, then the apparent kurtosis coefficient cannot exceed 3/(bD), with D being the apparent diffusion coefficient.
+
+Minimizing the linear least squares object function subject to linear equality and
+inequality constraints can be done with quadratic programming
+(QP) [Gill et al., 1981]. A solution is given by the active set method. Initially,
+the unconstrained closed-form solution is computed and checked on its feasibility.
+An estimate is called feasible if none of the constraints is violated. If so, this
+unconstrained estimate is the solution, i.e. the global optimum, of the constrained
+optimization problem. However, if at least one constraint is violated, a feasible
+initial guess will be computed using linear programming methods to initiate an
+iterative process. So, basically, the active set method is an iterative method that
+solves a sequence of equality-constrained quadratic subproblems during which the
+set of active constraints are iteratively updated. The final solution always satisfies
+all constraints.
+
 
 # Parameter calculation
 Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced [Veraart et al., 2011a]. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are:
