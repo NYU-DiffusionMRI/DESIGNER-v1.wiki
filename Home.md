@@ -37,6 +37,7 @@ being measured, diffusional tensor estimates must be physically and biologically
 meaningful. Unfortunately, in many cases, diffusion and kurtosis values might lie
 outside a physically acceptable range due to the presence of noise, imaging artifacts
 such as Gibbs ringing, or misalignment of the diffusion-weighted images. Hence, following constraints are often imposed during tensor fitting:
+
 **1. Positive apparent diffusion coefficient:**
 To reconcile with the physical phenomenon of molecular diffusion, Dapp should be
 positive along each possible gradient direction. Alternatively, one can state that the
