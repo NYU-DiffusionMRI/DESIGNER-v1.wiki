@@ -10,10 +10,10 @@ enabling researchers to obtain information about the orientation and integrity o
 underlying tissue. Unfortunately, due to hardware limitations and time constraints,
 the full displacement PDF can generally not be computed. However, the cumulant
 expansion of the diffusion-weighted signal allows extracting several statistics from
-that PDF. Indeed, the second order cumulant expansion – cf. Diffusion Tensor
+that PDF. Indeed, the second order cumulant expansion in terms of q – Diffusion Tensor
 Imaging (DTI) – provides the standard deviation of the displacement, which relates
 to the diffusion coefficient by the Einstein equation. Extending the series expansion
-to the fourth order – cf. Diffusion Kurtosis Imaging (DKI) – would reveal the
+to the fourth order of q – Diffusion Kurtosis Imaging (DKI) – would reveal the
 kurtosis of the displacement PDF. Both diffusion and kurtosis values have shown
 to be useful in the diagnosis of stroke and to investigate white matter pathologies.
 
