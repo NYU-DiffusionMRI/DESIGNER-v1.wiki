@@ -12,7 +12,7 @@ Since the apparent diffusion tensor has 6 independent elements and the kurtosis 
 Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced [Veraart et al., 2011a]. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are:
 
 # Pitfalls
-
+## Interpretation
 The potential risk of DKI and DTI is the over-interpretation of observed changes
 in diffusional measures. Both models just arise from a mathematical expansion
 of the diffusion-weighted signal as a function of the b-value and, as such, do not
@@ -28,6 +28,8 @@ two non-exchanging compartments: an intra-axonal space, consisting of parallel i
 compartments is assumed to be anisotropic and Gaussian. The white matter
 model links the DKI metrics to microstructural properties such as the axonal water
 fraction and the tortuosity of the extra-axonal space.
+
+## Outliers or "black voxels"
 
 #White matter tract integrity metrics
 
