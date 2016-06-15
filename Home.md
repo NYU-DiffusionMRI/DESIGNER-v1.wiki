@@ -9,8 +9,8 @@ Since the apparent diffusion tensor has 6 independent elements and the kurtosis 
 # Tensor estimation
 
 # Parameter calculation
+Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced [Veraart et al., 2011a]. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are:
 
 # Pitfalls
 
 # Usage
-
