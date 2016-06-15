@@ -89,7 +89,7 @@ model links the DKI metrics to microstructural properties such as the axonal wat
 fraction and the tortuosity of the extra-axonal space.
 
 ## Outliers or "black voxels"
-The Kurtosis model is an ill-conditioned problem. Kurtosis is undefined when diffusivity is zero, and kurtosis parameters (and therefore downstream model parameters) are sensitive to small fluctuations in diffusivity due to noise or artifacts. This is demonstrated by the equations and figure below. The presence of Gibbs artifacts in the DW signal propagates into the notorious black voxels that are sometimes present in kurtosis maps. 
+The Kurtosis model is an ill-conditioned problem. Kurtosis is undefined when diffusivity is zero, and kurtosis parameters (and therefore downstream model parameters) are sensitive to small fluctuations in diffusivity due to noise or artifacts. This is demonstrated by the equations and figure below. The presence of Gibbs artifacts in the DW signal propagates into the notorious black voxels that are sometimes present in kurtosis maps [Veraart et al. 2015].
 
 We recommend the use of a processing pipeline that addresses potential sources of undesirable signal fluctuations, such as Designer, described above.
 
@@ -99,3 +99,4 @@ We recommend the use of a processing pipeline that addresses potential sources o
 # Usage
 
 ## References 
+Veraart, Jelle, et al. "Gibbs ringing in diffusion MRI." Magnetic resonance in medicine (2015).
