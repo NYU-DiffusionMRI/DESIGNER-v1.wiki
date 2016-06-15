@@ -63,8 +63,7 @@ substantiated without the justification of a biophysical model that helps to int
 the biophysical meaning of DTI/DKI metric changes. Recently, the two-tensor
 model has been studied to elucidate the underpinnings of DKI contrast [Fieremans
 et al., 2011]. In that model, it is assumed that brain white matter consists of
-two non-exchanging compartments: an intra-axonal space, consisting of parallel impermeable cylindrical axons and an extra-axonal space. The diffusion in both
-compartments is assumed to be anisotropic and Gaussian. The white matter
+two non-exchanging compartments: an intra-axonal space, consisting of parallel impermeable cylindrical axons and an extra-axonal space. The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter
 model links the DKI metrics to microstructural properties such as the axonal water
 fraction and the tortuosity of the extra-axonal space.
 
