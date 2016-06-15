@@ -13,4 +13,22 @@ Since the diffusion tensor is a subset of the diffusion kurtosis model parameter
 
 # Pitfalls
 
+The potential risk of DKI and DTI is the over-interpretation of observed changes
+in diffusional measures. Both models just arise from a mathematical expansion
+of the diffusion-weighted signal as a function of the b-value and, as such, do not
+involve any biophysical modeling [Fieremans et al., 2011, De Santis et al., 2012,
+Nilsson et al., 2013]. From a change in kurtosis or diffusivity, one might only
+conclude that there is something in the tissue microstructure that is changing
+the way that molecules can diffuse. More specific inferences, however, are not
+substantiated without the justification of a biophysical model that helps to interpret
+the biophysical meaning of DTI/DKI metric changes. Recently, the two-tensor
+model has been studied to elucidate the underpinnings of DKI contrast [Fieremans
+et al., 2011]. In that model, it is assumed that brain white matter consists of
+two non-exchanging compartments: an intra-axonal space, consisting of parallel impermeable cylindrical axons and an extra-axonal space. The diffusion in both
+compartments is assumed to be anisotropic and Gaussian. The white matter
+model links the DKI metrics to microstructural properties such as the axonal water
+fraction and the tortuosity of the extra-axonal space.
+
+#White matter tract integrity metrics
+
 # Usage
