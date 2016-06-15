@@ -1,4 +1,21 @@
 # Diffusion Kurtosis Imaging:
+The sensitization of a MR image to the molecular diffusion is called diffusion-weighted MRI (or
+diffusion MRI, dMRI). Statistically spoken, the signal intensity of each voxel in a
+diffusion MR image depends on the displacement probability distribution function
+(PDF) of water molecules captured in the imaged volume. The knowledge of that
+displacement PDF would provide information about the geometry of the underlying
+tissue microstructure, at scales much smaller than the imaging resolution. For
+example, in fibrous tissue, water molecules tend to diffuse more along the fibers,
+enabling researchers to obtain information about the orientation and integrity of the
+underlying tissue. Unfortunately, due to hardware limitations and time constraints,
+the full displacement PDF can generally not be computed. However, the cumulant
+expansion of the diffusion-weighted signal allows extracting several statistics from
+that PDF. Indeed, the second order cumulant expansion – cf. Diffusion Tensor
+Imaging (DTI) – provides the standard deviation of the displacement, which relates
+to the diffusion coefficient by the Einstein equation. Extending the series expansion
+to the fourth order – cf. Diffusion Kurtosis Imaging (DKI) – would reveal the
+kurtosis of the displacement PDF. Both diffusion and kurtosis values have shown
+to be useful in the diagnosis of stroke and to investigate white matter pathologies.
 
 # Data acquisition:
 
