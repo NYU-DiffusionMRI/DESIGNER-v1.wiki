@@ -24,6 +24,27 @@ Since the apparent diffusion tensor has 6 independent elements and the kurtosis 
 # Data processing
 
 # Tensor estimation
+The DTI and DKI model have in common that they can be
+structured into a linear regression form depending on the natural logarithm of the
+diffusion-weighted MR signals. The (weighted) linear least squares estimator has a
+closed-form solution and a low computation cost. Moreover, the linear estimators
+are very accurate, especially compared to the nonlinear alternative if the SNR of all
+(Rician distributed) data exceeds two. If that condition is not met, more advanced
+estimators need to be considered (mail jelle.veraart@nyumc.org for more information).
+
+As diffusion of water molecules is a physical property of the tissue
+being measured, diffusional tensor estimates must be physically and biologically
+meaningful. Unfortunately, in many cases, diffusion and kurtosis values might lie
+outside a physically acceptable range due to the presence of noise, imaging artifacts
+such as Gibbs ringing, or misalignment of the diffusion-weighted images. Hence, following constraints are often imposed during tensor fitting:
+**1. Positive apparent diffusion coefficient:**
+To reconcile with the physical phenomenon of molecular diffusion, Dapp should be
+positive along each possible gradient direction. Alternatively, one can state that the
+diffusion tensor D should be positive definite.
+
+**2. Positive apparent kurtosis coefficient**
+The theoretical minimal kurtosis value equals -2 [Evans et al., 2000]. However, in the context
+of dMRI, -3/7 might be a more appropriate lower bound on Kapp as stated by Jensen et al. [2005]. Indeed, Jensen et al. [2005] showed that given water molecules confined to spherical pores, the kurtosis converges to -3/7 with the diffusion time going to infinity. In that asymptotic case, diffusion would be fully restricted. However, fully restricted diffusion is not expected in biological tissue. Therefore, it is generally assumed that the apparent kurtosis coefficient should be positive.
 
 # Parameter calculation
 Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced [Veraart et al., 2011a]. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are:
