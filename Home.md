@@ -18,21 +18,19 @@ kurtosis of the displacement PDF. Both diffusion and kurtosis values have shown
 to be useful in the diagnosis of stroke and to investigate white matter pathologies.
 
 # Data acquisition:
-
-Since the apparent diffusion tensor has 6 independent elements and the kurtosis tensor has 15 elements, there is a total of 21 parameters to be estimated. As an additional degree of freedom is associated with the noise free nondiffusion-weighted signal at least 22 diffusion-weighted images must be acquired for DKI. It can be further shown that there must be at least three distinct b-values, which only differ in the gradient magnitude. Furthermore, at least 15 distinct diffusion (gradient) directions are required (Jensen et al. 2005). Some additional consideration must be made.  The maximal b-value should be chosen carefully and is a trade-off between accuracy and precision. While for DTI, diffusion-weighted images are typically acquired with rather low b-values, about 1000 *s⁄mm<sup>2</sup>* , somewhat stronger diffusion sensitizing gradients need to be applied for DKI as the quadratic term in the b-value needs to be apparent. It is shown that b-values of about 2000 *s⁄mm<sup>2</sup>*  are sufficient to measure the degree of non-Gaussianity with an acceptable precision (Jensen & Helpern 2010). 
+Since the apparent diffusion tensor has 6 independent elements and the kurtosis tensor has 15 elements, there is a total of 21 parameters to be estimated*<sup>1,2</sup>*. As an additional degree of freedom is associated with the noise free nondiffusion-weighted signal at least 22 diffusion-weighted images must be acquired for DKI. It can be further shown that there must be at least three distinct b-values, which only differ in the gradient magnitude. Furthermore, at least 15 distinct diffusion (gradient) directions are required*<sup>1</sup>*. Some additional consideration must be made.  The maximal b-value should be chosen carefully and is a trade-off between accuracy and precision. While for DTI, diffusion-weighted images are typically acquired with rather low b-values, about 1000 *s⁄mm<sup>2</sup>* , somewhat stronger diffusion sensitizing gradients need to be applied for DKI as the quadratic term in the b-value needs to be apparent. It is shown that b-values of about 2000 *s⁄mm<sup>2</sup>*  are sufficient to measure the degree of non-Gaussianity with an acceptable precision *<sup>3</sup>*. 
 
 A wide range of DKI data acquisition protocols in line with these considerations are possible and
-reported in recent literature. Depending on the set of diffusion parameters one is interested in, a specific acquisition protocol can be computed, i.e. b-values and gradient directions, that is optimal in terms of highest achievable precision on the measurements of interest (Poot et al., 2010; mail jelle.veraart@nyumc.org for more information).
+reported in recent literature. Depending on the set of diffusion parameters one is interested in, a specific acquisition protocol can be computed, i.e. b-values and gradient directions, that is optimal in terms of highest achievable precision on the measurements of interest*<sup>5</sup>* (mail jelle.veraart@nyumc.org for more information).
 
 # Data processing
-
 Diffusion-weighted images are corrupted by noise, Gibbs ringing, EPI distortions, eddy current distortions, motion, and other physiological artifacts. The correction of those artifacts to improve the visual and statistical inspection of the diffusion data gets lots of attention by many research around the world. The everlasting development of tools and software packages reflects the importance of good quality diffusion weighted data for accurate, precise, and robust DTI and DKI analyses. At this moment, we don't provide a full pre-processing pipeline (work in progress), however, we recommend to process your diffusion-weighted as follows prior to applying _dki_fit.m_:
 
-1. **Denoising** (www.mrtrix.com, function _dwidenoise_)
-2. **Gibbs correction** (https://bitbucket.org/reisert/unring)  
+1. **Denoising<sup>6</sup>** (www.mrtrix.com, function _dwidenoise_)
+2. **Gibbs correction<sup>7</sup>** (https://bitbucket.org/reisert/unring)  
 3. **EPI distortion correction** (www.fmrib.ox.ac.uk/fsl, function _topup_)
 4. **Eddy current distortion and motion correction** (www.fmrib.ox.ac.uk/fsl, function _eddy_)
-5. **Outliers detection** (http://visielab.uantwerpen.be/irlls)
+5. **Outliers detection<sup>8</sup>** (http://visielab.uantwerpen.be/irlls)
 
 A streamlined version of this pipeline will be provided as soon as possible. Obviously, users are free to skip, change, or add steps to this pipeline as they please.  Don't hesitate to contact jelle.veraart@nyumc.org if you have questions or comments regarding the pre-processing.
     
@@ -42,14 +40,14 @@ structured into a linear regression form depending on the natural logarithm of t
 diffusion-weighted MR signals. The (weighted) linear least squares estimator has a
 closed-form solution and a low computation cost. Moreover, the linear estimators
 are very accurate, especially compared to the nonlinear alternative if the SNR of all
-(Rician distributed) data exceeds two. If that condition is not met, more advanced
-estimators need to be considered (mail jelle.veraart@nyumc.org for more information).
+(Rician distributed) data exceeds two<sup>9</sup>. If that condition is not met, more advanced
+estimators need to be considered<sup>10</sup> (mail jelle.veraart@nyumc.org for more information).
 
 As diffusion of water molecules is a physical property of the tissue
 being measured, diffusional tensor estimates must be physically and biologically
 meaningful. Unfortunately, in many cases, diffusion and kurtosis values might lie
 outside a physically acceptable range due to the presence of noise, imaging artifacts
-such as Gibbs ringing, or misalignment of the diffusion-weighted images. Hence, following constraints are often imposed during tensor fitting:
+such as Gibbs ringing, or misalignment of the diffusion-weighted images. Hence, following constraints are often imposed during tensor fitting<sup>11</sup>:
 
 **1. Positive apparent diffusion coefficient:**
 To reconcile with the physical phenomenon of molecular diffusion, Dapp should be
@@ -65,7 +63,7 @@ direction is a monotonically decreasing function of the b-value, then the appare
 
 Minimizing the linear least squares object function subject to linear equality and
 inequality constraints can be done with quadratic programming
-(QP) [Gill et al., 1981]. A solution is given by the active set method. Initially,
+(QP). A solution is given by the active set method. Initially,
 the unconstrained closed-form solution is computed and checked on its feasibility.
 An estimate is called feasible if none of the constraints is violated. If so, this
 unconstrained estimate is the solution, i.e. the global optimum, of the constrained
@@ -78,7 +76,7 @@ all constraints.
 
 
 # Parameter calculation
-Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced [Veraart et al., 2011a]. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are: mean kurtosis, radial kurtosis, and axial kurtosis.
+Since the diffusion tensor is a subset of the diffusion kurtosis model parameters, all DTI parameters  can again be computed. It is noteworthy that, on the one hand, DKI provides a more objective and accurate quantification of these scalar metrics in that the b-value dependence of the estimated diffusivity is eliminated or at least strongly reduced <sup>12</sup>. On the other hand, DKI provides additional rotationally invariant metrics of diffusional non- Gaussianity, complementary to the diffusion metric obtained with DTI. The most commonly used kurtosis metrics are: mean kurtosis, radial kurtosis, and axial kurtosis.
 
 # Pitfalls
 ## Interpretation
@@ -99,8 +97,7 @@ We recommend the use of a processing pipeline that addresses potential sources o
 ![](https://github.com/NYU-DiffusionMRI/WMTI/blob/master/pitfalls.png)
 #White matter tract integrity metrics
 
-Recently, the two-tensor model has been studied to elucidate the underpinnings of DKI contrast [Fieremans
-et al., 2011]. In that model, coined _white matter tract integrity (WMTI)_, it is assumed that brain white matter consists of two non-exchanging compartments: an intra-axonal space (ias), consisting of parallel impermeable cylindrical axons and an extra-axonal space (eas). The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter model links the DKI metrics to microstructural properties such as the axonal water fraction and the tortuosity of the extra-axonal space.
+Recently, the two-tensor model has been studied to elucidate the underpinnings of DKI contrast. In that model, coined _white matter tract integrity (WMTI)_, it is assumed that brain white matter consists of two non-exchanging compartments: an intra-axonal space (ias), consisting of parallel impermeable cylindrical axons and an extra-axonal space (eas). The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter model links the DKI metrics to microstructural properties such as the axonal water fraction and the tortuosity of the extra-axonal space.
 
 Please consider following underlying assumptions when interpreting the WMTI metrics:
 1.  Axons are assumed to be perfectly aligned. Hence, analysis should be limited to highly coherent fiber bundles.
@@ -123,11 +120,14 @@ The resulting parameter maps can be saved in preferred image format afterwards. 
 2. H. Lu, J.H. Jensen, A. Ramani, J.A. Helpern. Three-dimensional characterization of non-Gaussian water diffusion in humans using diffusion kurtosis imaging (DKI). NMR Biomed 2006;19:236-247.
 3. J.H. Jensen, J.A. Helpern. MRI Quantification of non-Gaussian water diffusion by kurtosis analysis. NMR Biomed 2010; 23:698-710.
 4. J. Veraart and J. Sijbers,  (2016) Diffusion Kurtosis Imaging, In W. Van Hecke,   L. Emsell, S. Sunaert (Eds.), Diffusion Tensor Imaging: a practical handbook, (pp. 407-418). New York, NY Springer. 
+5. D.H. Poot, A.J. den Dekker, E. Achten, M. Verhoye, J. Sijbers. Optimal experimental design for diffusion kurtosis imaging. IEEE TMI, 29(3):819-29, 2010.
+6. J. Veraart, E. Fieremans, and D.S. Novikov. Diffusion MRI noise mapping using random matrix theory. Magnetic Resonance in Medicine, 2016, early view, DOI: 10.1002/mrm.26059
+7. J. Veraart, E. Fieremans, I.O. Jelescu, F. Knoll, and D.S. Novikov. Gibbs ringing in diffusion MRI. Magnetic Resonance in Medicine, 76(1) 301-314, 2016.
+8. Q. Collier, J. Veraart, B. Jeurissen, A.J. den Dekker, and J. Sijbers.  Iterative reweighted linear least squares for accurate, fast, and robust estimation of diffusion magnetic resonance parameters. Magnetic Resonance in Medicine, 73(6):2174-2184, 2015.
+9. J. Veraart, J. Sijbers, S. Sunaert, A. Leemans, and B. Jeurissen. Weighted linear least squares estimation of diffusion MRI parameters: strenghts, limitations and pitfalls. NeuroImage, 81:335-346, 2013. 
+10. J. Veraart, J. Rajan, R.R. Peeters, A. Leemans, S. Suneart, and J. Sijber.s Comprehensive framework for accurate diffusion MRI parameter estimation. Magnetic Resonance in Medicine, 70(4):972-84, 2013.
+11. A. Tabesh, J.H. Jensen, B.A. Ardekani, J.A. Helpern. Estimation of tensors and tensor-derived measures in diffusional kurtosis imaging. Magn Reson Med 2011; 65:823-836.
+12. J. Veraart, D.H. Poot, W. Van Hecke, I. Blockx, A. Van der Linden, M. Verhoye, and J. Sijbers. More accurate estimation of diffusion tensor parameters using diffusion kurtosis imaging. Magnetic Resonance in Medicine, 65(1):138-145, 2011.
 
 
-2. J. Veraart, D.H. Poot, W. Van Hecke, I. Blockx, A. Van der Linden, M. Verhoye, and J. Sijbers. More accurate estimation of diffusion tensor parameters using diffusion kurtosis imaging. Magnetic Resonance in Medicine, 65(1):138-145, 2011.
-3. J. Veraart, J. Rajan, R.R. Peeters, A. Leemans, S. Suneart, and J. Sijber.s Comprehensive framework for accurate diffusion MRI parameter estimation. Magnetic Resonance in Medicine, 70(4):972-84, 2013.
-4. J. Veraart, J. Sijbers, S. Sunaert, A. Leemans, and B. Jeurissen. Weighted linear least squares estimation of diffusion MRI parameters: strenghts, limitations and pitfalls. NeuroImage, 81:335-346, 2013. 
-5. Q. Collier, J. Veraart, B. Jeurissen, A.J. den Dekker, and J. Sijbers.  Iterative reweighted linear least squares for accurate, fast, and robust estimation of diffusion magnetic resonance parameters. Magnetic Resonance in Medicine, 73(6):2174-2184, 2015.
-6. J. Veraart, E. Fieremans, I.O. Jelescu, F. Knoll, and D.S. Novikov. Gibbs ringing in diffusion MRI. Magnetic Resonance in Medicine, 76(1) 301-314, 2016.
-7. J. Veraart, E. Fieremans, and D.S. Novikov. Diffusion MRI noise mapping using random matrix theory. Magnetic Resonance in Medicine, 2016, early view, DOI: 10.1002/mrm.26059
+
