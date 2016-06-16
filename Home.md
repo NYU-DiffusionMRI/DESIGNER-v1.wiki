@@ -104,7 +104,7 @@ et al., 2011]. In that model, coined _white matter tract integrity (WMTI)_, it i
 
 Please consider following underlying assumptions when interpreting the WMTI metrics:
 1.  Axons are assumed to be perfectly aligned. Hence, analysis should be limited to highly coherent fiber bundles.
-2.  Intra-axonal diffusivity along the fiber is assumed to be smaller than extra-axonal diffusivity along the fiber. Recently, we 
+2.  Intra-axonal diffusivity along the fiber is assumed to be smaller than extra-axonal diffusivity along the fiber. Recent developments in microstructural modeling of the white matter indicate that the opposite might be true. Therefore we now allow users to compute that _second_ option or "branch" ([awf, eas, ias] = wmti_parameters(dt, mask, 2)) to complete their analysis.
 
 # Usage
 Currently, we only provide Matlab code, without support for reading or writing Dicom, NifTi, or other commonly used data formats. We ask the user to read their data in matlab using customized tools (e.g. http://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image for NifTi) and work with matlab variables onwards. The variables that needs to be created are: diffusion weighted data matrix _dwi_ [x, y, z, ndwis], diffusion-weighted gradient encoding scheme _b_ [ndwis, 4], and, optionally, a brainmask covering the region-of-interest.
