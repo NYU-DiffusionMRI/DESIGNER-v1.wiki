@@ -85,17 +85,11 @@ Since the diffusion tensor is a subset of the diffusion kurtosis model parameter
 The potential risk of DKI and DTI is the over-interpretation of observed changes
 in diffusional measures. Both models just arise from a mathematical expansion
 of the diffusion-weighted signal as a function of the b-value and, as such, do not
-involve any biophysical modeling [Fieremans et al., 2011, De Santis et al., 2012,
-Nilsson et al., 2013]. From a change in kurtosis or diffusivity, one might only
+involve any biophysical modeling. From a change in kurtosis or diffusivity, one might only
 conclude that there is something in the tissue microstructure that is changing
 the way that molecules can diffuse. More specific inferences, however, are not
 substantiated without the justification of a biophysical model that helps to interpret
-the biophysical meaning of DTI/DKI metric changes. Recently, the two-tensor
-model has been studied to elucidate the underpinnings of DKI contrast [Fieremans
-et al., 2011]. In that model, it is assumed that brain white matter consists of
-two non-exchanging compartments: an intra-axonal space, consisting of parallel impermeable cylindrical axons and an extra-axonal space. The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter
-model links the DKI metrics to microstructural properties such as the axonal water
-fraction and the tortuosity of the extra-axonal space.
+the biophysical meaning of DTI/DKI metric changes. 
 
 ## Outliers or "black voxels"
 The Kurtosis model is an ill-conditioned problem. Kurtosis is undefined when diffusivity is zero, and kurtosis parameters (and therefore downstream model parameters) are sensitive to small fluctuations in diffusivity due to noise or artifacts. This is demonstrated by the equations and figure below, where the presence of Gibbs artifacts in the diffusion weighted signal propagates into the notorious black voxels that are sometimes present in kurtosis maps [Veraart et al. 2015].
@@ -104,6 +98,13 @@ We recommend the use of a processing pipeline that addresses potential sources o
 
 ![](https://github.com/NYU-DiffusionMRI/WMTI/blob/master/pitfalls.png)
 #White matter tract integrity metrics
+
+Recently, the two-tensor model has been studied to elucidate the underpinnings of DKI contrast [Fieremans
+et al., 2011]. In that model, coined _white matter tract integrity (WMTI)_, it is assumed that brain white matter consists of two non-exchanging compartments: an intra-axonal space (ias), consisting of parallel impermeable cylindrical axons and an extra-axonal space (eas). The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter model links the DKI metrics to microstructural properties such as the axonal water fraction and the tortuosity of the extra-axonal space.
+
+Please consider following underlying assumptions when interpreting the WMTI metrics:
+1. Axons are assumed to be perfectly aligned. Hence, analysis should be limited to highly coherent fiber bundles.
+2. 
 
 # Usage
 Currently, we only provide Matlab code, without support for reading or writing Dicom, NifTi, or other commonly used data formats. We ask the user to read their data in matlab using customized tools (e.g. http://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image for NifTi) and work with matlab variables onwards. The variables that needs to be created are: diffusion weighted data matrix _dwi_ [x, y, z, ndwis], diffusion-weighted gradient encoding scheme _b_ [ndwis, 4], and, optionally, a brainmask covering the region-of-interest.
