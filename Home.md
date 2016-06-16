@@ -103,8 +103,8 @@ Recently, the two-tensor model has been studied to elucidate the underpinnings o
 et al., 2011]. In that model, coined _white matter tract integrity (WMTI)_, it is assumed that brain white matter consists of two non-exchanging compartments: an intra-axonal space (ias), consisting of parallel impermeable cylindrical axons and an extra-axonal space (eas). The diffusion in both compartments is assumed to be anisotropic and Gaussian. The white matter model links the DKI metrics to microstructural properties such as the axonal water fraction and the tortuosity of the extra-axonal space.
 
 Please consider following underlying assumptions when interpreting the WMTI metrics:
-1. Axons are assumed to be perfectly aligned. Hence, analysis should be limited to highly coherent fiber bundles.
-2. 
+1.  Axons are assumed to be perfectly aligned. Hence, analysis should be limited to highly coherent fiber bundles.
+2.  Intra-axonal diffusivity along the fiber is assumed to be smaller than extra-axonal diffusivity along the fiber. Recently, we 
 
 # Usage
 Currently, we only provide Matlab code, without support for reading or writing Dicom, NifTi, or other commonly used data formats. We ask the user to read their data in matlab using customized tools (e.g. http://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image for NifTi) and work with matlab variables onwards. The variables that needs to be created are: diffusion weighted data matrix _dwi_ [x, y, z, ndwis], diffusion-weighted gradient encoding scheme _b_ [ndwis, 4], and, optionally, a brainmask covering the region-of-interest.
