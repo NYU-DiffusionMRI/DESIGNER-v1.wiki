@@ -106,7 +106,7 @@ We recommend the use of a processing pipeline that addresses potential sources o
 #White matter tract integrity metrics
 
 # Usage
-Currently, we only provide Matlab code, without support for reading or writing Dicom, NifTi, or other commonly used data formats. We ask the user to read their data in matlab using customized tools (e.g. http://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image for NifTi) and work with matlab variables instead. The variables that needs to be created are: diffusion weighted data matrix _dwi_ [x, y, z, ndwis], diffusion-weighted gradient encoding scheme _b_ [ndwis, 4], and, optionally, a brainmask covering the region-of-interest.
+Currently, we only provide Matlab code, without support for reading or writing Dicom, NifTi, or other commonly used data formats. We ask the user to read their data in matlab using customized tools (e.g. http://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image for NifTi) and work with matlab variables onwards. The variables that needs to be created are: diffusion weighted data matrix _dwi_ [x, y, z, ndwis], diffusion-weighted gradient encoding scheme _b_ [ndwis, 4], and, optionally, a brainmask covering the region-of-interest.
 
 Commands:
 
@@ -114,7 +114,7 @@ Commands:
 * [fa, md, rd, ad, fe, mk,  rk, ak] = dki_parameters(dt, mask)
 * [awf, eas, ias] = wmti_parameters(dt, mask, branch)
 
-More details on input and output variables is provided in the respective help files.
+The resulting parameter maps can be saved in preferred image format afterwards. More details on input and output variables is provided in the respective help files. 
 
 
 ## References 
