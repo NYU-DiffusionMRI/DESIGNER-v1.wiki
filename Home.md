@@ -13,7 +13,7 @@ expansion of the diffusion-weighted signal allows extracting several statistics 
 that PDF. Indeed, the second order cumulant expansion in terms of q – Diffusion Tensor
 Imaging (DTI) – provides the standard deviation of the displacement, which relates
 to the diffusion coefficient by the Einstein equation. Extending the series expansion
-to the fourth order of q – Diffusion Kurtosis Imaging (DKI) – would reveal the
+to the fourth order of q – Diffusion Kurtosis Imaging*<sup>1-4</sup>* (DKI) – would reveal the
 kurtosis of the displacement PDF. Both diffusion and kurtosis values have shown
 to be useful in the diagnosis of stroke and to investigate white matter pathologies.
 
@@ -119,7 +119,12 @@ The resulting parameter maps can be saved in preferred image format afterwards. 
 
 
 ## References 
-1. J. Veraart and J. Sijbers,  (2016) Diffusion Kurtosis Imaging, In W. Van Hecke,   L. Emsell, S. Sunaert (Eds.), Diffusion Tensor Imaging: a practical handbook, (pp. 407-418). New York, NY Springer 
+1. J.H. Jensen, J.A. Helpern, A. Ramani, H. Lu, K. Kaczynski. Diffusional kurtosis imaging: the quantification of non-Gaussian water diffusion by means of MRI. Magn Reson Med 2005;53:1432-1440.
+2. H. Lu, J.H. Jensen, A. Ramani, J.A. Helpern. Three-dimensional characterization of non-Gaussian water diffusion in humans using diffusion kurtosis imaging (DKI). NMR Biomed 2006;19:236-247.
+3. J.H. Jensen, J.A. Helpern. MRI Quantification of non-Gaussian water diffusion by kurtosis analysis. NMR Biomed 2010; 23:698-710.
+4. J. Veraart and J. Sijbers,  (2016) Diffusion Kurtosis Imaging, In W. Van Hecke,   L. Emsell, S. Sunaert (Eds.), Diffusion Tensor Imaging: a practical handbook, (pp. 407-418). New York, NY Springer. 
+
+
 2. J. Veraart, D.H. Poot, W. Van Hecke, I. Blockx, A. Van der Linden, M. Verhoye, and J. Sijbers. More accurate estimation of diffusion tensor parameters using diffusion kurtosis imaging. Magnetic Resonance in Medicine, 65(1):138-145, 2011.
 3. J. Veraart, J. Rajan, R.R. Peeters, A. Leemans, S. Suneart, and J. Sijber.s Comprehensive framework for accurate diffusion MRI parameter estimation. Magnetic Resonance in Medicine, 70(4):972-84, 2013.
 4. J. Veraart, J. Sijbers, S. Sunaert, A. Leemans, and B. Jeurissen. Weighted linear least squares estimation of diffusion MRI parameters: strenghts, limitations and pitfalls. NeuroImage, 81:335-346, 2013. 
