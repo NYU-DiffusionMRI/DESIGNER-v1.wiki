@@ -34,7 +34,7 @@ Diffusion-weighted images are corrupted by noise, Gibbs ringing, EPI distortions
 4. **Eddy current distortion and motion correction** (www.fmrib.ox.ac.uk/fsl, function _eddy_)
 5. **Outliers detection** (http://visielab.uantwerpen.be/irlls)
 
-A streamlined version of this pipeline will be provided as soon as possible. Obviously, users are free to skip, change, or add steps to this pipeline as they please. 
+A streamlined version of this pipeline will be provided as soon as possible. Obviously, users are free to skip, change, or add steps to this pipeline as they please.  Don't hesitate to contact jelle.veraart@nyumc.org if you have questions or comments regarding the pre-processing.
     
 # Tensor estimation
 The DTI and DKI model have in common that they can be
