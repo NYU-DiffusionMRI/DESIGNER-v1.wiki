@@ -120,9 +120,9 @@ The resulting parameter maps can be saved in preferred image format afterwards. 
 
 ## References 
 1. J. Veraart and J. Sijbers,  (2016) Diffusion Kurtosis Imaging, In W. Van Hecke,   L. Emsell, S. Sunaert (Eds.), Diffusion Tensor Imaging: a practical handbook, (pp. 407-418). New York, NY Springer 
-2. J. Veraart et al. More accurate estimation of diffusion tensor parameters using diffusion kurtosis imaging. Magnetic Resonance in Medicine, 65(1):138-145, 2011.
-3. J. Veraart et al. Comprehensive framework for accurate diffusion MRI parameter estimation. Magnetic Resonance in Medicine, 70(4):972-84, 2013.
-4. J. Veraart et al. Weighted linear least squares estimation of diffusion MRI parameters: strenghts, limitations and pitfalls. NeuroImage, 81:335-346, 2013. 
-5. Q. Collier, J. Veraart et al.  Iterative reweighted linear least squares for accurate, fast, and robust estimation of diffusion magnetic resonance parameters. Magnetic Resonance in Medicine, 2014, in press.
-6. J. Veraart et al. Gibbs ringing in diffusion MRI. Magnetic Resonance in Medicine, 2015, in press.
-7. J. Veraart et al. Diffusion MRI noise mapping using random matrix theory. Magnetic Resonance in Medicine, 2015, in press.
+2. J. Veraart, D.H. Poot, W. Van Hecke, I. Blockx, A. Van der Linden, M. Verhoye, and J. Sijbers. More accurate estimation of diffusion tensor parameters using diffusion kurtosis imaging. Magnetic Resonance in Medicine, 65(1):138-145, 2011.
+3. J. Veraart, J. Rajan, R.R. Peeters, A. Leemans, S. Suneart, and J. Sijber.s Comprehensive framework for accurate diffusion MRI parameter estimation. Magnetic Resonance in Medicine, 70(4):972-84, 2013.
+4. J. Veraart, J. Sijbers, S. Sunaert, A. Leemans, and B. Jeurissen. Weighted linear least squares estimation of diffusion MRI parameters: strenghts, limitations and pitfalls. NeuroImage, 81:335-346, 2013. 
+5. Q. Collier, J. Veraart, B. Jeurissen, A.J. den Dekker, and J. Sijbers.  Iterative reweighted linear least squares for accurate, fast, and robust estimation of diffusion magnetic resonance parameters. Magnetic Resonance in Medicine, 73(6):2174-2184, 2015.
+6. J. Veraart, E. Fieremans, I.O. Jelescu, F. Knoll, and D.S. Novikov. Gibbs ringing in diffusion MRI. Magnetic Resonance in Medicine, 76(1) 301-314, 2016.
+7. J. Veraart, E. Fieremans, and D.S. Novikov. Diffusion MRI noise mapping using random matrix theory. Magnetic Resonance in Medicine, 2016, early view, DOI: 10.1002/mrm.26059
