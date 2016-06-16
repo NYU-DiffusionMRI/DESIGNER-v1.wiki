@@ -57,8 +57,7 @@ positive along each possible gradient direction. Alternatively, one can state th
 diffusion tensor D should be positive definite.
 
 **2. Positive apparent kurtosis coefficient**
-The theoretical minimal kurtosis value equals -2 [Evans et al., 2000]. However, in the context
-of dMRI, -3/7 might be a more appropriate lower bound on Kapp as stated by Jensen et al. [2005]. Indeed, Jensen et al. [2005] showed that given water molecules confined to spherical pores, the kurtosis converges to -3/7 with the diffusion time going to infinity. In that asymptotic case, diffusion would be fully restricted. However, fully restricted diffusion is not expected in biological tissue. Therefore, it is generally assumed that the apparent kurtosis coefficient should be positive.
+Theoretically, kurtosis might be negative if diffusion is fully restricted. However, fully restricted diffusion is not expected in biological tissue. Therefore, it is generally assumed that the apparent kurtosis coefficient should be positive.
 
 **3. Upper bound on apparent kurtosis coefficient**
 Assuming that the log-transformed diffusion-weighted signal along a fixed gradient
