@@ -111,9 +111,9 @@ Currently, we only provide Matlab code, without support for reading or writing D
 
 Commands:
 
-[b0, dt] = dki_fit(dwi, grad, mask, constraints)
-[fa, md, rd, ad, fe, mk,  rk, ak] = dki_parameters(dt, mask);
-[awf, eas, ias] = wmti_parameters(dt, mask, branch);
+* [b0, dt] = dki_fit(dwi, grad, mask, constraints)
+* [fa, md, rd, ad, fe, mk,  rk, ak] = dki_parameters(dt, mask)
+* [awf, eas, ias] = wmti_parameters(dt, mask, branch)
 
 More details on input and output variables is provided in the respective help files.
 
