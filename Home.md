@@ -26,6 +26,14 @@ reported in recent literature. Depending on the set of diffusion parameters one 
 
 # Data processing
 
+Diffusion-weighted images are corrupted by noise, Gibbs ringing, EPI distortions, eddy current distortions, motion, and other physiological artifacts. The correction of those artifacts to improve the visual and statistical inspection of the diffusion data gets lots of attention by many research around the world. The everlasting development of tools and software packages reflects the importance of good quality diffusion weighted data for accurate, precise, and robust DTI and DKI analyses. At this moment, we don't provide a full pre-processing pipeline (work in progress), however, we recommend to process your diffusion-weighted as follows prior to applying dki_fit.m:
+
+1. ###Denoising; recommended software: www.mrtrix.com, function "dwidenoise"
+2. ###Gibbs correction;  
+
+    
+
+
 # Tensor estimation
 The DTI and DKI model have in common that they can be
 structured into a linear regression form depending on the natural logarithm of the
