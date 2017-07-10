@@ -34,3 +34,5 @@ Users interested in running DESIGNER should follow the following steps:
      PATH=${UNRING}/fsl:${PATH}
      export PATH
      ```
+
+Designer has a large number of options. DESIGNER.py usage can be viewed by running ``python DESIGNER.py`` or ``python DESIGNER.py -help``
