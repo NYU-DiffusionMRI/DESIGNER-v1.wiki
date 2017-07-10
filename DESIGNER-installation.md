@@ -37,10 +37,12 @@ Users interested in running DESIGNER should follow the following steps:
 
 Designer has a large number of options. DESIGNER.py usage can be viewed by running ``python DESIGNER.py`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
 
-``python DESIGNER.py dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
+```
+python DESIGNER.py dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
 -denoise -extent 5,5,5 \
 -degibbs fsl \
 -rician \
 -prealign -eddy -rpe_pair dwi_rpe.nii.gz -pe_dir AP \
 -b1correct \
--DTIparams -DKIparams -WMTIparams -fit_constraints 0,1,1 -outliers``
+-DTIparams -DKIparams -WMTIparams -fit_constraints 0,1,1 -outliers
+```
