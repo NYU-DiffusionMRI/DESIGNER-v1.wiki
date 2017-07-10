@@ -1,10 +1,15 @@
 DESIGNER.py is a python script that performs complete diffusion weighted image processing. It uses libraries from FSL (https://fsl.fmrib.ox.ac.uk/fsl/fslwiki), mrtrix3 (http://www.mrtrix.org/), and MATLAB to perform DWI denoising, Gibbs artifact correction, Rician bias correction, EPI distortion correction, Eddy current correction, motion correction, B1 bias field correction, outlier rejection, and Tensor fitting. This script will run on either Linux or Mac OS X as long as the shell environement is set up correctly. 
+
 Users interested in running DESIGNER should follow the following steps:
+
+
+
 1.  Clone or download our main repositpry - Diffusion-Kurtosis-Imaging, which includes DESIGNER.py as well as its supporting MATLAB functions. We also rely on Matlab tools for Nifti and Analyze Images (https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image)
+
 2.  Set up the python engine for matlab: 
 
-     cd "matlabroot/extern/engines/python"
-     python setup.py install
+     ``cd "matlabroot/extern/engines/python"``
+     ``python setup.py install``
 
 3.  Make sure that mrtrix3 and fsl binaries are correctly sourced in your shell environment PATH viarable:
 
