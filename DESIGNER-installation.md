@@ -35,7 +35,7 @@ Users interested in running DESIGNER should follow the following steps:
      export PATH
      ```
 5.  IRWLLS outlier detection is performed using a script from University of Antwerp -
- irlls.m (http://visielab.uantwerpen.be/sites/default/files/research_topic_files/irlls_0.zip). If you intend to use the outliers option, this matlab script should be downloaded and added to the Diffusion-Kurtosis-Imaging directory before running designer.
+ irlls.m (http://visielab.uantwerpen.be/sites/default/files/research_topic_files/irlls_0.zip). If you intend to use the -outliers option, this matlab script should be downloaded and added to the Diffusion-Kurtosis-Imaging directory before running designer.
 
 Designer has a large number of options. DESIGNER.py usage can be viewed by running ``python DESIGNER.py`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
 
