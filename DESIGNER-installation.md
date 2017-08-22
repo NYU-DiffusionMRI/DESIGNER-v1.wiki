@@ -32,6 +32,5 @@ python DESIGNER.py dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
 -degibbs fsl \
 -rician \
 -prealign -eddy -rpe_pair dwi_rpe.nii.gz -pe_dir AP \
--b1correct \
 -DTIparams -DKIparams -WMTIparams -fit_constraints 0,1,1 -outliers
 ```
