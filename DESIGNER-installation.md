@@ -29,7 +29,7 @@ Designer has a large number of options. DESIGNER.py usage can be viewed by runni
 ```
 python DESIGNER.py dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
 -denoise -extent 5,5,5 \
--degibbs fsl \
+-degibbs \
 -rician \
 -prealign -eddy -rpe_pair dwi_rpe.nii.gz -pe_dir AP \
 -DTIparams -DKIparams -WMTIparams -fit_constraints 0,1,1 -outliers
