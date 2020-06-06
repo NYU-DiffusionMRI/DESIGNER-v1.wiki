@@ -23,7 +23,7 @@ Users interested in running DESIGNER should follow the following steps:
 
 4. Add designer to your PATH variable by adding the line
     ``` 
-        export PATH="<path/to/designer>/bin:${PATH"
+        export PATH="<path/to/designer>/bin:${PATH}"
     ```
     or by changing the working directory to `<path/to/designer>` and running `<path/to/mrtrix3>/set_path`
 
