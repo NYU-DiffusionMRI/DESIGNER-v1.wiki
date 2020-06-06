@@ -17,6 +17,7 @@ Users interested in running DESIGNER should follow the following steps:
      ln -s <path/to/mrtrix3>/bin/mrtrix3.py <path/to/designer>/bin
      ```
     If designer is installed on a file system that does not allow symbolic links, you can also directly copy this file to the designer/bin directory.
+    ```
      cp <path/to/mrtrix3>/bin/mrtrix3.py <path/to/designer>/bin
      ```
 
