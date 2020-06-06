@@ -17,32 +17,32 @@ Users interested in running DESIGNER should follow the following steps:
      ln -s <path/to/mrtrix3>/bin/mrtrix3.py <path/to/DESIGNER>/bin
      ```
     If designer is installed on a file system that does not allow symbolic links, you can also directly copy this file to the designer/bin directory.
-    ```
+    ``` bash
      cp <path/to/mrtrix3>/bin/mrtrix3.py <path/to/DESIGNER>/bin
-     ```
+    ```
 
 4. Add designer to your PATH variable by adding the line
-    ``` 
-        export PATH="<path/to/DESIGNER>/bin:${PATH}"
-    ```
+   ``` bash
+     export PATH="<path/to/DESIGNER>/bin:${PATH}"
+   ```
     to the bash profile or by changing the working directory to `<path/to/DESIGNER>` and running `<path/to/mrtrix3>/set_path`
 
 4.  You may also need to set the permissions of the designer binary file:
-    ```
-        chmod a+x <path/to/DESIGNER>/bin/designer
+    ``` bash
+     chmod a+x <path/to/DESIGNER>/bin/designer
     ```
 
 If we assume designer and mrtrix3 have both been installed in the home directory, then the following example script will configure the designer installation. 
-    ```
-    cd "/usr/local/MATLAB/R2019A/extern/engines/python"
-    python setup.py install
+    ``` bash
+     cd "/usr/local/MATLAB/R2019A/extern/engines/python"
+     python setup.py install
 
-    ln -s ~/mrtrix3/bin/mrtrix3.py ~/DESIGNER/bin
+     ln -s ~/mrtrix3/bin/mrtrix3.py ~/DESIGNER/bin
 
-    cd ~/DESIGNER
-    ../mrtrix3/set_path
+     cd ~/DESIGNER
+     ../mrtrix3/set_path
 
-    chmod a+x ~/DESIGNER/bin/designer
+     chmod a+x ~/DESIGNER/bin/designer
     ```
 
 
