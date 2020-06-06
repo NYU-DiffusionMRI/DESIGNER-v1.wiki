@@ -43,7 +43,7 @@ If we assume designer and mrtrix3 have both been installed in the home directory
      ../mrtrix3/set_path
 
      chmod a+x ~/DESIGNER/bin/designer
-    ```
+```
 
 
 Designer has a large number of options. designer usage can be viewed by running ``designer`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
