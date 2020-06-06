@@ -42,7 +42,7 @@ ln -s ~/mrtrix3/bin/mrtrix3.py ~/DESIGNER/bin
 cd ~/DESIGNER
 ../mrtrix3/set_path
 
-chmod a+x <path/to/DESIGNER>/bin/designer
+chmod a+x ~/DESIGNER/bin/designer
 ```
 
 
