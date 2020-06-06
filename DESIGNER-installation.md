@@ -12,20 +12,25 @@ Users interested in running DESIGNER should follow the following steps:
      python setup.py install
      ```
 
-3.  Make sure that mrtrix3 and fsl binaries are correctly sourced in your shell environment PATH viarable:
+3.  Link the mrtrix3.py setup module to the designer/bin as explained in detail in the [mrtrix3 external module documentation]:
      ``` bash
-     MRTRIXDIR=<path/to/mrtrix3>
-     FSLDIR=<path/to/fsl>
-     . ${FSLDIR}/etc/fslconf/fsl.sh
-     PATH=${FSLDIR}/bin:${PATH}
-     PATH=${MRTRIXDIR}/bin:${PATH}
-     export FSLDIR PATH
+     ln -s <path/to/mrtrix3>/bin/mrtrix3.py <path/to/designer>/bin
+     ```
+    If designer is installed on a file system that does not allow symbolic links, you can also directly copy this file to the designer/bin directory.
+     cp <path/to/mrtrix3>/bin/mrtrix3.py <path/to/designer>/bin
      ```
 
-Designer has a large number of options. DESIGNER.py usage can be viewed by running ``python DESIGNER.py`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
+4. Add designer to your PATH variable by adding the line
+    ``` 
+        export PATH="<path/to/designer>/bin:${PATH"
+    ```
+    or by changing the working directory to `<path/to/designer>` and running `<path/to/mrtrix3>/set_path`
+
+
+Designer has a large number of options. designer usage can be viewed by running ``designer`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
 
 ```
-python DESIGNER.py dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
+designer dwi1.nii.gz,dwi2.nii.gz,dwi3.nii.gz designer_params \
 -denoise -extent 5,5,5 \
 -degibbs \
 -rician \
