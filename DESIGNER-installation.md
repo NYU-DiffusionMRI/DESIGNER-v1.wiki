@@ -34,15 +34,15 @@ Users interested in running DESIGNER should follow the following steps:
 
 If we assume designer and mrtrix3 have both been installed in the home directory, then the following example script will configure the designer installation. 
 ```
-     cd /usr/local/MATLAB/R2019A/extern/engines/python
-     python setup.py install
+cd /usr/local/MATLAB/R2019A/extern/engines/python
+python setup.py install
 
-     ln -s ~/mrtrix3/bin/mrtrix3.py ~/DESIGNER/bin
+ln -s ~/mrtrix3/bin/mrtrix3.py ~/DESIGNER/bin
 
-     cd ~/DESIGNER
-     ../mrtrix3/set_path
+cd ~/DESIGNER
+../mrtrix3/set_path
 
-     chmod a+x ~/DESIGNER/bin/designer
+chmod a+x ~/DESIGNER/bin/designer
 ```
 
 
