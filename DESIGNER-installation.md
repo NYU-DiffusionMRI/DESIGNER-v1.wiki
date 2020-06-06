@@ -25,7 +25,7 @@ Users interested in running DESIGNER should follow the following steps:
     ``` 
         export PATH="<path/to/designer>/bin:${PATH}"
     ```
-    or by changing the working directory to `<path/to/designer>` and running `<path/to/mrtrix3>/set_path`
+    to the bash profile or by changing the working directory to `<path/to/designer>` and running `<path/to/mrtrix3>/set_path`
 
 
 Designer has a large number of options. designer usage can be viewed by running ``designer`` or ``python DESIGNER.py -help``. An example call to DESIGNER.py is shown below (dwi1,2,and 3 are hypothetical diffusion datasets).
