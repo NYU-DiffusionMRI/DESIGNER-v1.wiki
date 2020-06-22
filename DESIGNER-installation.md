@@ -4,7 +4,7 @@ Users interested in running DESIGNER should follow the following steps:
 
 
 
-1.  Clone or download our main repositpry - Diffusion-Kurtosis-Imaging, which includes DESIGNER.py as well as its supporting MATLAB functions. We also rely on Matlab tools for Nifti and Analyze Images (https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image)
+1.  Clone or download our main repositpry - Diffusion-Kurtosis-Imaging, which includes DESIGNER.py as well as its supporting MATLAB functions. 
 
 2.  Set up the python engine for matlab: 
      ``` bash
