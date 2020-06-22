@@ -12,7 +12,7 @@ Users interested in running DESIGNER should follow the following steps:
      python setup.py install
      ```
 
-3.  Link the mrtrix3.py setup module to the designer/bin as explained in detail in the [mrtrix3 external module documentation]:
+3.  Link the mrtrix3.py setup module to the designer/bin as explained in detail in the [[mrtrix3 external module documentation](https://mrtrix.readthedocs.io/en/dev/tips_and_tricks/external_modules.html)]:
      ``` bash
      ln -s <path/to/mrtrix3>/bin/mrtrix3.py <path/to/DESIGNER>/bin
      ```
